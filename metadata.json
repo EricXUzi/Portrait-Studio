@@ -1,0 +1,5 @@
+{
+  "name": "AI Portrait Studio",
+  "description": "Transform your photo into 6 distinct artistic styles using the Gemini Nano Banana model. Create professional headshots, fashion covers, and cinematic portraits instantly.",
+  "requestFramePermissions": []
+}
